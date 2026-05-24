@@ -1,0 +1,69 @@
+C:\Users\user\Desktop\MyGrifindoToysPayroll\MyGrifindoToysPayroll\bin\Debug\MyGrifindoToysPayroll.exe.config
+C:\Users\user\Desktop\MyGrifindoToysPayroll\MyGrifindoToysPayroll\bin\Debug\MyGrifindoToysPayroll.exe
+C:\Users\user\Desktop\MyGrifindoToysPayroll\MyGrifindoToysPayroll\bin\Debug\MyGrifindoToysPayroll.pdb
+C:\Users\user\Desktop\MyGrifindoToysPayroll\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\MyGrifindoToysPayroll\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.Properties.Resources.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.csproj.GenerateResource.cache
+C:\Users\user\Desktop\MyGrifindoToysPayroll\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\MyGrifindoToysPayroll\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.exe
+C:\Users\user\Desktop\MyGrifindoToysPayroll\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.pdb
+C:\Users\user\Desktop\MyGrifindoToysPayroll\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmLogin.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmAdmin.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmContactDetails.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmEmployee.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmEmployeeType.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmHoliday.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmSetting.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmLeave.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmAttendance.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmEmployeeSalary.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmLeaveAssign.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmEmployeeInsurance.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmDashboard.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmInsuarance.resources
+C:\Users\user\Documents\MY Assignments\1st Semester\Programming\My System\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\bin\Debug\MyGrifindoToysPayroll.exe.config
+C:\Users\user\Documents\MY Assignments\1st Semester\Programming\My System\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\bin\Debug\MyGrifindoToysPayroll.exe
+C:\Users\user\Documents\MY Assignments\1st Semester\Programming\My System\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\bin\Debug\MyGrifindoToysPayroll.pdb
+C:\Users\user\Documents\MY Assignments\1st Semester\Programming\My System\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.csproj.AssemblyReference.cache
+C:\Users\user\Documents\MY Assignments\1st Semester\Programming\My System\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmEmployeeInsurance.resources
+C:\Users\user\Documents\MY Assignments\1st Semester\Programming\My System\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmAttendance.resources
+C:\Users\user\Documents\MY Assignments\1st Semester\Programming\My System\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmContactDetails.resources
+C:\Users\user\Documents\MY Assignments\1st Semester\Programming\My System\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmDashboard.resources
+C:\Users\user\Documents\MY Assignments\1st Semester\Programming\My System\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmEmployee.resources
+C:\Users\user\Documents\MY Assignments\1st Semester\Programming\My System\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmEmployeeSalary.resources
+C:\Users\user\Documents\MY Assignments\1st Semester\Programming\My System\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmEmployeeType.resources
+C:\Users\user\Documents\MY Assignments\1st Semester\Programming\My System\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmAdmin.resources
+C:\Users\user\Documents\MY Assignments\1st Semester\Programming\My System\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmHoliday.resources
+C:\Users\user\Documents\MY Assignments\1st Semester\Programming\My System\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmInsuarance.resources
+C:\Users\user\Documents\MY Assignments\1st Semester\Programming\My System\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmLeave.resources
+C:\Users\user\Documents\MY Assignments\1st Semester\Programming\My System\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmLeaveAssign.resources
+C:\Users\user\Documents\MY Assignments\1st Semester\Programming\My System\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmLogin.resources
+C:\Users\user\Documents\MY Assignments\1st Semester\Programming\My System\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmSetting.resources
+C:\Users\user\Documents\MY Assignments\1st Semester\Programming\My System\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.Properties.Resources.resources
+C:\Users\user\Documents\MY Assignments\1st Semester\Programming\My System\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.csproj.GenerateResource.cache
+C:\Users\user\Documents\MY Assignments\1st Semester\Programming\My System\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\MY Assignments\1st Semester\Programming\My System\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.exe
+C:\Users\user\Documents\MY Assignments\1st Semester\Programming\My System\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.pdb
+C:\Users\user\Desktop\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\bin\Debug\MyGrifindoToysPayroll.exe.config
+C:\Users\user\Desktop\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\bin\Debug\MyGrifindoToysPayroll.exe
+C:\Users\user\Desktop\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\bin\Debug\MyGrifindoToysPayroll.pdb
+C:\Users\user\Desktop\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmEmployeeInsurance.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmAttendance.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmContactDetails.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmDashboard.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmEmployee.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmEmployeeSalary.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmEmployeeType.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmAdmin.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmHoliday.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmInsuarance.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmLeave.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmLeaveAssign.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmLogin.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.FrmSetting.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.Properties.Resources.resources
+C:\Users\user\Desktop\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.csproj.GenerateResource.cache
+C:\Users\user\Desktop\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.exe
+C:\Users\user\Desktop\MyGrifindoToysPayroll V4\MyGrifindoToysPayroll\obj\Debug\MyGrifindoToysPayroll.pdb
